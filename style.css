@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 10px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+.controls-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    width: 90%;
+    max-width: 1200px;
+}
+
+.checkbox-group,
+.period-group {
+    /* Changed to row for horizontal layout */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; /* Allow wrapping for responsiveness */
+    justify-content: flex-start; /* Align items to the start */
+    gap: 15px; /* Increased gap for better spacing */
+    align-items: center; /* Vertically center items */
+}
+
+.options-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.checkbox-group h3,
+.period-group h3,
+.options-group h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #34495e;
+    width: 100%; /* Ensure heading takes full width in a row container */
+    text-align: left;
+}
+
+.checkbox-group label,
+.options-group label,
+.options-group select {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.period-group button {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.2s;
+}
+
+.period-group button:hover {
+    background-color: #45a049;
+}
+
+.period-group button.active {
+    background-color: #2196F3; /* Blue for active */
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.5);
+}
+
+.chart-wrapper {
+    position: relative;
+    width: 90%;
+    max-width: 1200px;
+    height: 500px; /* Fixed height for the chart */
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+}
+
+canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.multiply-factors {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #555;
+    text-align: left;
+    line-height: 1.4;
+}
+
+.multiply-factors strong {
+    color: #333;
+}

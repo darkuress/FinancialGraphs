@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Index Graphs</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Key Financial Indexes</h1>
+
+    <div class="chart-wrapper">
+        <canvas id="combinedChart"></canvas>
+    </div>
+
+    <div class="controls-container">
+        <div class="checkbox-group">
+            <h3>Toggle Indexes:</h3>
+            <label><input type="checkbox" id="toggleGold" checked> Gold</label>
+            <label><input type="checkbox" id="toggleOil" checked> Oil</label>
+            <label><input type="checkbox" id="toggleSP500" checked> S&P 500</label>
+            <label><input type="checkbox" id="toggleNasdaq" checked> Nasdaq</label>
+            <label><input type="checkbox" id="toggleDollarIndex" checked> US Dollar Index</label>
+        </div>
+
+        <div class="period-group">
+            <h3>Select Period:</h3>
+            <button class="period-btn" data-period="12500">50 Years</button>
+            <button class="period-btn" data-period="5000">20 Years</button>
+            <button class="period-btn" data-period="2500">10 Years</button>
+            <button class="period-btn" data-period="1250">5 Years</button>
+            <button class="period-btn active" data-period="250">1 Year</button> <!-- Approx 250 trading days -->
+            <button class="period-btn" data-period="125">6 Months</button>
+            <button class="period-btn" data-period="60">3 Months</button>
+            <button class="period-btn" data-period="20">1 Month</button>
+            <button class="period-btn" data-period="5">1 Week</button>
+            <button class="period-btn" data-period="1">1 Day</button>
+        </div>
+
+        <div class="options-group">
+            <h3>Normalization:</h3>
+            <select id="normalizationType">
+                <option value="raw">Raw Values</option>
+                <option value="percent">Percentage Change</option>
+                <option value="base2000" selected>Base-2000 Normalized</option>
+            </select>
+            <div id="multiplyFactors" class="multiply-factors"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
